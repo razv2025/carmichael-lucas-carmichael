@@ -1,4 +1,4 @@
-# arXiv submission kit (v1.3)
+# arXiv submission kit (v1.3.1)
 
 Upload **only** `paper/clc.tex` (single file; bibliography is inline, no .bbl or figures needed). arXiv compiles with pdflatex;
 the packages used (amsart, amsmath, amssymb, amsthm, booktabs, array, url, enumitem, algorithm, algpseudocode, xcolor, hyperref)
